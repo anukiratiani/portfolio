@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
 <title>Ani Ratiani — Portfolio</title>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +29,7 @@ body { font-family:'Nunito',sans-serif; cursor:default; user-select:none; backgr
 
 /* BACKGROUND */
 #desktop {
-  position:relative; width:100vw; height:100dvh; overflow:hidden;
+  position:relative; width:100vw; height:100vh; height:100dvh; overflow:hidden;
   background: linear-gradient(180deg,
     #c9e8f8 0%,
     #dff0e8 52%,
@@ -175,9 +175,9 @@ body { font-family:'Nunito',sans-serif; cursor:default; user-select:none; backgr
   overflow:hidden;
   animation:winOpen 0.2s cubic-bezier(0.34,1.5,0.64,1);
   z-index:200;
-  /* default size — overridden per-window */
   width:min(480px,94vw);
   max-height:calc(100vh - 90px);
+  max-height:calc(100dvh - 90px);
 }
 .window.active{display:flex}
 @keyframes winOpen{
@@ -191,6 +191,7 @@ body { font-family:'Nunito',sans-serif; cursor:default; user-select:none; backgr
     left:2vw  !important;
     top:10px  !important;
     max-height:calc(100vh - 80px);
+    max-height:calc(100dvh - 80px);
   }
 }
 
