@@ -1076,12 +1076,51 @@ body { font-family:'Nunito',sans-serif; cursor:default; user-select:none; backgr
       </div>
     </div>
   </div>
+  <div class="slide">
+    <div class="slide-card">
+      <h3 style="margin-bottom:12px">Household Electricity Consumption Prediction</h3>
 
+      <div class="proj-section-label">Feature importance</div>
+      <div style="width:100%;border-radius:8px;overflow:hidden;border:1px solid #c8e6c9;margin-bottom:12px;line-height:0;background:#fff">
+        <img src="projectphotos/ml1.png" alt="Feature importance chart"
+             style="width:100%;height:auto;display:block;cursor:pointer"
+             onclick="openLightbox(this.src)">
+      </div>
+
+      <div class="proj-section-label">Data exploration</div>
+      <div class="proj-images-grid">
+        <img src="projectphotos/ml2.png" alt="Consumption distribution" class="proj-img"
+             style="height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff"
+             onclick="openLightbox(this.src)">
+        <img src="projectphotos/ml3.png" alt="Correlation matrix" class="proj-img"
+             style="height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff"
+             onclick="openLightbox(this.src)">
+      </div>
+
+      <p style="font-size:13px;color:#3a6a38;line-height:1.6;margin-bottom:12px">
+        Built a regression model that predicts 30-day household electricity consumption (kWh) from 70,000 records. Cleaned invalid and missing values without dropping any rows, using medians and modes learned on the training split only to avoid data leakage. Compared Polynomial Regression, KNN and Decision Tree models, and selected degree-3 Polynomial Regression (R² 0.86 on unseen test data). Ranked predictors by retraining the model with one feature removed at a time: outdoor temperature, electric heating and electric hot water had the largest impact.
+      </p>
+
+      <div class="slide-tags">
+        <span class="tag">Python</span>
+        <span class="tag">scikit-learn</span>
+        <span class="tag">pandas</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">Matplotlib</span>
+        <span class="tag">Polynomial Regression</span>
+        <span class="tag">Jupyter</span>
+      </div>
+
+      <div class="slide-link" style="margin-top:12px">
+        <a href="https://github.com/anukiratiani/Household-Electricity-Consumption-Prediction" target="_blank">&#8599; View on GitHub</a>
+      </div>
+    </div>
+  </div>
 </div>
 
       <div class="slide-nav">
         <button class="nav-btn" onclick="changeSlide(-1)">&#8249;</button>
-        <span class="slide-counter" id="slideCounter">1 / 6</span>
+        <span class="slide-counter" id="slideCounter">1 / 3</span>
         <button class="nav-btn" onclick="changeSlide(1)">&#8250;</button>
       </div>
       <div class="slide-dots" id="slideDots"></div>
